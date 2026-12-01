@@ -1,0 +1,18 @@
+{
+  "name": "iotflows-mtconnect-gateway",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Publish execution state and part counts from an MTConnect agent to IoTFlows",
+  "license": "Apache-2.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@iotflows/device": "^1.0.0",
+    "@iotflows/mtconnect": "^1.0.0"
+  }
+}
