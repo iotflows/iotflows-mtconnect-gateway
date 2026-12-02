@@ -12,7 +12,7 @@
     "node": ">=20"
   },
   "dependencies": {
-    "@iotflows/device": "^1.0.0",
+    "@iotflows/device": "^1.1.0",
     "@iotflows/mtconnect": "^1.0.0"
   }
 }
